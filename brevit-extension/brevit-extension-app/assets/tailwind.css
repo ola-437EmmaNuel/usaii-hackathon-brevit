@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3730a3;
+  --color-primary-dark: #1e1b4b;
+  --color-surface: #f3f4f8;
+  --color-card: #ffffff;
+  --color-border: #e5e7f0;
+  --color-text-primary: #111827;
+  --color-text-muted: #6b7280;
+  --color-error: #dc2626;
+  --color-error-surface: #fee2e2;
+  --color-success-icon: #3730a3;
+
+  --font-display: "Lexend", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius-card: 16px;
+  --radius-button: 8px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.08), 0 4px 16px rgba(55,48,163,0.06);
+  --shadow-modal: 0 8px 32px rgba(0,0,0,0.16);
+  --shadow-fab: 0 4px 12px rgba(55,48,163,0.24);
+}
